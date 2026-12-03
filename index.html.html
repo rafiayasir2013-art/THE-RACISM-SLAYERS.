@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Racism Slayer – Fighting Racial Inequality</title>
+<meta name="description" content="Racism Slayer: studies, stories and a fund to fight racial inequality and the legacy of slavery.">
+<style>
+:root{--bg:#faf7f2;--card:#fff;--ink:#1b1b1b;--mute:#5d5d5d;--acc:#b3261e;--acc2:#1f3a5f;--line:#e4ddd2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141414;--card:#1e1e1e;--ink:#f1ede6;--mute:#b0aba2;--acc:#ff6b61;--acc2:#8fb4e8;--line:#333}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,'Times New Roman',serif}
+h1,h2,h3,nav,button,label,.tag{font-family:system-ui,-apple-system,'Segoe UI',Arial,sans-serif}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav{max-width:1000px;margin:auto;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;padding:12px 20px}
+nav b{font-size:20px;color:var(--acc);margin-right:auto;letter-spacing:.5px}
+nav a{color:var(--ink);text-decoration:none;font-size:15px}
+nav a:hover{color:var(--acc)}
+section{max-width:1000px;margin:auto;padding:56px 20px}
+.hero{text-align:center;padding:80px 20px 60px}
+.hero h1{font-size:clamp(38px,8vw,72px);margin:0 0 12px;line-height:1.05}
+.hero h1 span{color:var(--acc)}
+.hero p{max-width:640px;margin:0 auto 26px;color:var(--mute);font-size:19px}
+.btn{display:inline-block;background:var(--acc);color:#fff;border:0;padding:12px 24px;border-radius:8px;font-size:16px;font-weight:600;cursor:pointer;text-decoration:none}
+.btn.alt{background:transparent;color:var(--acc2);border:2px solid var(--acc2);margin-left:8px}
+h2{font-size:32px;margin:0 0 8px}
+.sub{color:var(--mute);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:6px 0;font-size:16px}
+.big{font-family:system-ui,sans-serif;font-size:40px;font-weight:800;color:var(--acc);line-height:1}
+.tag{display:inline-block;font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--acc2);margin-bottom:6px}
+.src{font-size:13px;color:var(--mute);font-family:system-ui,sans-serif}
+.alt-bg{background:var(--card);border-block:1px solid var(--line)}
+.amt{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.amt button{padding:10px 20px;border-radius:8px;border:2px solid var(--acc2);background:transparent;color:var(--acc2);font-size:16px;font-weight:700;cursor:pointer}
+.amt button.on{background:var(--acc2);color:var(--bg)}
+.bar{height:14px;background:var(--line);border-radius:8px;overflow:hidden;margin:10px 0 4px}
+.bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .6s}
+label{display:block;font-weight:600;font-size:14px;margin:14px 0 4px}
+input,textarea,select{width:100%;padding:11px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:16px system-ui,sans-serif}
+textarea{min-height:130px;resize:vertical}
+.story{border-left:4px solid var(--acc);padding:6px 16px;margin:14px 0;background:var(--bg);border-radius:0 8px 8px 0}
+.story small{color:var(--mute);font-family:system-ui,sans-serif}
+.note{font-size:13px;color:var(--mute);font-family:system-ui,sans-serif;margin-top:10px}
+.ok{color:var(--acc2);font-weight:700;font-family:system-ui,sans-serif;margin-top:10px}
+footer{text-align:center;padding:36px 20px;color:var(--mute);font-size:14px;border-top:1px solid var(--line);font-family:system-ui,sans-serif}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;z-index:20;padding:20px}.modal .card{width:100%;max-width:400px;max-height:90vh;overflow:auto}.tabs{display:flex;gap:8px;margin-bottom:6px}.tabs button{flex:1;padding:10px;border:0;border-bottom:3px solid var(--line);background:none;color:var(--ink);font-weight:700;cursor:pointer;font-size:15px}.tabs button.on{border-color:var(--acc);color:var(--acc)}.err{color:var(--acc);font:600 14px system-ui,sans-serif;margin-top:8px}.lnk{background:none;border:1px solid var(--acc2);color:var(--acc2);border-radius:8px;padding:7px 14px;font-weight:700;cursor:pointer;font-size:14px}
+.art figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}.art svg{width:100%;height:auto;max-height:190px}.art figcaption{font:14px/1.4 system-ui,sans-serif;color:var(--mute);margin-top:6px}.art img{width:100%;border-radius:8px;display:block}details.card{margin-bottom:14px}summary{cursor:pointer;font:700 19px system-ui,sans-serif}details p{margin:12px 0 0}
+.credit{text-align:center;padding:48px 20px 56px;background:var(--card);border-top:1px solid var(--line);font-family:system-ui,-apple-system,'Segoe UI',Arial,sans-serif}.credit h2{font-size:clamp(34px,8vw,64px);margin:0 0 14px;color:var(--acc);letter-spacing:.5px}.credit p{margin:0;color:var(--mute);font-size:18px}.credit b{color:var(--ink)}
+</style>
+</head>
+<body>
+<header><nav>
+<b>✊ RACISM SLAYER</b>
+<a href="#about">About</a><a href="#studies">Studies</a><a href="#art">Art</a><a href="#articles">Articles</a><a href="#stories">Stories</a><a href="#fund">Fund</a><a href="#feedback">Feedback</a><button class="lnk" id="ab">Log in / Sign up</button>
+</nav></header>
+
+<div class="hero">
+<h1>Slay <span>Racism.</span><br>Not Hope.</h1>
+<p>Racism and the legacy of slavery still shape jobs, wealth, health and justice. We share the evidence, amplify real voices, and fund the fight for equality.</p>
+<a class="btn" href="#stories">Share Your Story</a><a class="btn alt" href="#fund">Support the Fund</a>
+</div>
+
+<section id="about">
+<h2>Why this matters</h2>
+<p class="sub">Slavery ended legally, but its effects were carried forward through segregation, redlining, unequal schooling and discrimination.</p>
+<div class="grid">
+<div class="card"><div class="big">~12.5M</div><p>Africans were forced onto slave ships across the Atlantic; roughly 10.7 million survived the voyage.</p><span class="src">Source: SlaveVoyages database</span></div>
+<div class="card"><div class="big">6×</div><p>Gap in typical household wealth between white and Black families in the United States (about $285,000 vs $45,000).</p><span class="src">Source: U.S. Federal Reserve, Survey of Consumer Finances 2022</span></div>
+<div class="card"><div class="big">50%</div><p>More callbacks for résumés with white-sounding names than identical résumés with Black-sounding names.</p><span class="src">Source: Bertrand &amp; Mullainathan, 2004</span></div>
+</div>
+</section>
+
+<section id="studies" class="alt-bg" style="max-width:none"><div style="max-width:1000px;margin:auto">
+<h2>Studies &amp; evidence</h2>
+<p class="sub">Research to read, cite and share. Always check the original source.</p>
+<div class="grid">
+<div class="card"><span class="tag">Employment</span><h3>Are Emily and Greg More Employable than Lakisha and Jamal?</h3><p>A field experiment that sent identical résumés with different names to employers and measured callbacks.</p><span class="src">American Economic Review, 2004</span></div>
+<div class="card"><span class="tag">History</span><h3>Lynching in America</h3><p>The Equal Justice Initiative documented thousands of racial terror lynchings between 1877 and 1950.</p><span class="src">Equal Justice Initiative</span></div>
+<div class="card"><span class="tag">Housing</span><h3>Mapping Inequality: Redlining</h3><p>Maps of 1930s federal “residential security” grades that steered investment away from Black neighbourhoods.</p><span class="src">University of Richmond, Digital Scholarship Lab</span></div>
+<div class="card"><span class="tag">Opportunity</span><h3>Race and Economic Opportunity</h3><p>Raj Chetty’s team found Black boys earn less than white boys even when raised in families of equal income.</p><span class="src">Opportunity Insights, 2018</span></div>
+<div class="card"><span class="tag">Health</span><h3>Racial Bias in Pain Assessment</h3><p>Research found false beliefs about biological differences affect how pain is treated for Black patients.</p><span class="src">Hoffman et al., PNAS, 2016</span></div>
+<div class="card"><span class="tag">Modern slavery</span><h3>Global Estimates of Modern Slavery</h3><p>Tens of millions of people are still in forced labour or forced marriage today.</p><span class="src">International Labour Organization &amp; Walk Free</span></div>
+</div>
+</div></section>
+
+<section id='art'>
+<h2>Art of inequality</h2>
+<p class='sub'>Three illustrations that turn the evidence into pictures.</p>
+<div class='grid art'>
+<figure><svg viewBox='0 0 200 150' role='img' aria-label='A broken chain'><g fill='none' stroke='var(--acc2)' stroke-width='10'><rect x='8' y='55' width='56' height='38' rx='19'/><rect x='48' y='55' width='56' height='38' rx='19' stroke-dasharray='95 60'/><rect x='140' y='58' width='52' height='34' rx='17' transform='rotate(18 166 75)'/></g><g stroke='var(--acc)' stroke-width='4' stroke-linecap='round'><path d='M112 40l8 12M126 30v16M108 112l12-10M128 118l-4-14'/></g></svg><figcaption>Broken chains: abolition was a beginning, not the end.</figcaption></figure>
+<figure><svg viewBox='0 0 200 150' role='img' aria-label='Unbalanced scales'><g stroke='var(--ink)' stroke-width='4' fill='none' stroke-linecap='round'><path d='M100 30v95M70 128h60M38 66L162 40'/><path d='M38 66l-18 38M38 66l18 38M162 40l-18 38M162 40l18 38'/></g><path d='M16 104h44a22 14 0 0 1-44 0z' fill='var(--acc)'/><path d='M140 78h44a22 14 0 0 1-44 0z' fill='var(--acc2)'/></svg><figcaption>Justice out of balance: the same crime, different outcomes.</figcaption></figure>
+<figure><svg viewBox='0 0 200 150' role='img' aria-label='Wealth gap bars'><g font-family='system-ui' font-size='11' text-anchor='middle' fill='var(--ink)'><rect x='38' y='20' width='44' height='100' fill='var(--acc2)'/><rect x='118' y='104' width='44' height='16' fill='var(--acc)'/><text x='60' y='138'>White</text><text x='140' y='138'>Black</text><text x='60' y='15'>$285k</text><text x='140' y='99'>$45k</text></g></svg><figcaption>Median household wealth, US, 2022 (Federal Reserve).</figcaption></figure>
+</div>
+<h3 style='margin:34px 0 10px'>Photo gallery</h3>
+<p class='sub'>Add your own photos in the <code>photos</code> folder (see the guide). Empty slots stay hidden.</p>
+<div class='grid art'>
+<figure><img src='photos/photo1.jpg' alt='' onerror="this.parentNode.style.display='none'"><figcaption>Photo 1 caption and credit</figcaption></figure>
+<figure><img src='photos/photo2.jpg' alt='' onerror="this.parentNode.style.display='none'"><figcaption>Photo 2 caption and credit</figcaption></figure>
+<figure><img src='photos/photo3.jpg' alt='' onerror="this.parentNode.style.display='none'"><figcaption>Photo 3 caption and credit</figcaption></figure>
+</div>
+</section>
+
+<section id='articles' class='alt-bg' style='max-width:none'><div style='max-width:1000px;margin:auto'>
+<h2>Articles</h2>
+<p class='sub'>Short reads on how history shapes the present.</p>
+<details class='card' open><summary>From slavery to the wealth gap</summary><p>When slavery ended in 1865, formerly enslaved people received no lasting compensation. Land set aside for them in 1865 was taken back within months. Sharecropping, Jim Crow laws and exclusion from many job and housing opportunities followed. Wealth passes from parents to children, so every blocked generation meant less to inherit, and the gap grew.</p></details>
+<details class='card'><summary>Redlining: how maps built segregation</summary><p>In the 1930s, a federal agency graded neighbourhoods by perceived lending risk, and Black areas were marked as hazardous. Banks and insurers used these maps to deny loans, which kept families from owning homes, the main way most people build wealth. The Fair Housing Act of 1968 banned the practice, yet many of those neighbourhoods still have lower incomes and fewer services today.</p></details>
+<details class='card'><summary>What you can do</summary><p>Learn the history and the data. Listen to people’s stories without arguing with them. Speak up when you see discrimination at work, school or online. Support organisations that give legal aid and education. Vote and advocate for fair laws. Small, steady actions add up.</p></details>
+</div></section>
+
+<section id="stories">
+<h2>Your story matters</h2>
+<p class="sub">Tell us about an experience of racial inequality. Share only what you are comfortable with. Anonymous is fine.</p>
+<div class="card">
+<label for="sn">Name (optional)</label><input id="sn" maxlength="60" placeholder="Anonymous">
+<label for="sc">Where did it happen? (optional)</label><input id="sc" maxlength="60" placeholder="City / Country">
+<label for="sk">Type</label>
+<select id="sk"><option>Workplace</option><option>School</option><option>Housing</option><option>Police / Justice</option><option>Healthcare</option><option>Public / Daily life</option><option>Family history of slavery</option></select>
+<label for="st">Your story</label><textarea id="st" maxlength="2000" placeholder="What happened? How did it affect you?"></textarea>
+<p><button class="btn" id="sb">Share my story</button></p>
+<div id="sm" class="ok"></div>
+<p class="note">Please don’t post other people’s private details. Stories you add are saved in this browser.</p>
+</div>
+<div id="list"></div>
+</section>
+
+<section id="fund" class="alt-bg" style="max-width:none"><div style="max-width:1000px;margin:auto">
+<h2>The Slayer Fund</h2>
+<p class="sub">Every contribution supports legal aid, education and community programs against racial discrimination.</p>
+<div class="grid">
+<div class="card">
+<h3>Choose an amount</h3>
+<div class="amt" id="amt"><button data-v="1">$1</button><button data-v="5">$5</button><button data-v="10" class="on">$10</button><button data-v="25">$25</button><button data-v="50">$50</button></div>
+<label for='pm'>Payment method</label><select id='pm'><option>Credit / debit card</option><option>PayPal</option><option>Bank transfer</option></select>
+<p class='note'>Card details are entered on the payment provider’s secure page (such as Stripe), never on this site.</p>
+<p><button class="btn" id="don">Donate $10</button></p>
+<div class="ok" id="dm"></div>
+<p class="note" id="acc">Log in or create an account to donate. Pledges are saved in this browser until a real payment link is connected.</p>
+</div>
+<div class="card">
+<h3>Where the money goes</h3>
+<p>⚖️ 40% Legal help for discrimination cases</p>
+<p>📚 30% Education &amp; scholarships</p>
+<p>🏘️ 20% Community programs</p>
+<p>📣 10% Awareness &amp; research</p>
+<div class="bar"><i id="bar"></i></div><span class="src">Example goal: $10,000 (replace with your real figures)</span>
+</div>
+</div>
+</div></section>
+
+<section id="feedback">
+<h2>Feedback</h2>
+<p class="sub">Tell us how we can do better.</p>
+<div class="card">
+<label for="fn">Your name or email (optional)</label><input id="fn" maxlength="80">
+<label for="fr">How would you rate the site?</label>
+<select id="fr"><option>⭐⭐⭐⭐⭐ Excellent</option><option>⭐⭐⭐⭐ Good</option><option>⭐⭐⭐ Okay</option><option>⭐⭐ Needs work</option><option>⭐ Poor</option></select>
+<label for="fm">Message</label><textarea id="fm" maxlength="1000"></textarea>
+<p><button class="btn" id="fb">Send feedback</button></p>
+<div id="fo" class="ok"></div>
+</div>
+</section>
+
+<div class="modal" id="md"><div class="card">
+<div class="tabs"><button id="tu" class="on">Sign up</button><button id="tl">Log in</button></div>
+<p class="note" style="margin-top:0">An account is needed to donate to the Slayer Fund.</p>
+<div id="nw"><label for="an">Full name</label><input id="an" maxlength="60" autocomplete="name"></div>
+<label for="ae">Email</label><input id="ae" type="email" autocomplete="email">
+<label for="ap">Password (min 6 characters)</label><input id="ap" type="password" autocomplete="current-password">
+<div class="err" id="ar"></div>
+<p><button class="btn" id="as">Create account</button> <button class="btn alt" id="ac">Cancel</button></p>
+</div></div>
+<footer>© 2026 Racism Slayer. Equality for everyone. Listen, learn, act.</footer>
+<div class="credit"><h2>By Mohib Yasir</h2><p><b>Helpers:</b> Haider Agha, Samin Ali Rizvi, Abdullah Khalid</p></div>
+
+<script>
+function load(k){try{return JSON.parse(localStorage.getItem(k)||'[]')}catch(e){return[]}}
+function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+var mem=load('rs_stories');
+function esc(s){return s.replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function render(){
+ var h=mem.slice().reverse().map(function(s){return '<div class="story"><p>'+esc(s.t)+'</p><small>— '+esc(s.n||'Anonymous')+(s.c?', '+esc(s.c):'')+' · '+esc(s.k)+'</small></div>'}).join('');
+ document.getElementById('list').innerHTML=h||'<p class="note">No stories yet. Be the first to share.</p>';
+}
+render();
+document.getElementById('sb').onclick=function(){
+ var t=document.getElementById('st').value.trim(),m=document.getElementById('sm');
+ if(t.length<20){m.textContent='Please write a little more (at least 20 characters).';return}
+ mem.push({n:document.getElementById('sn').value.trim(),c:document.getElementById('sc').value.trim(),k:document.getElementById('sk').value,t:t});
+ save('rs_stories',mem);render();
+ document.getElementById('st').value='';m.textContent='Thank you for sharing. Your voice matters. ✊';
+};
+var amt=10;
+document.getElementById('amt').onclick=function(e){
+ var b=e.target.closest('button');if(!b)return;
+ amt=b.dataset.v;
+ [].forEach.call(this.children,function(x){x.classList.remove('on')});b.classList.add('on');
+ document.getElementById('don').textContent='Donate $'+amt;
+};
+function G(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function S(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+var PAY_LINK='';
+var users=G('rs_users',{}),me=G('rs_me',null),dons=G('rs_don',[]),mode='up',$=function(i){return document.getElementById(i)};
+if(me&&!users[me])me=null;
+function sha(p,s){return crypto.subtle.digest('SHA-256',new TextEncoder().encode(s+p)).then(function(b){return [].map.call(new Uint8Array(b),function(x){return('0'+x.toString(16)).slice(-2)}).join('')})}
+function ui(){
+ $('ab').textContent=me?'Hi, '+users[me].name.split(' ')[0]+' · Log out':'Log in / Sign up';
+ var mine=0,all=3500;dons.forEach(function(d){all+=d.a;if(d.e===me)mine+=d.a});
+ $('bar').style.width=Math.min(100,all/100)+'%';
+ $('acc').textContent=me?('Signed in as '+me+'. Your pledges so far: $'+mine+'.'):'Log in or create an account to donate. Pledges are saved in this browser until a real payment link is connected.';
+}
+function setMode(m){mode=m;$('tu').className=m==='up'?'on':'';$('tl').className=m==='in'?'on':'';$('nw').style.display=m==='up'?'block':'none';$('as').textContent=m==='up'?'Create account':'Log in';$('ar').textContent=''}
+function openM(m){setMode(m);$('md').style.display='flex'}
+function closeM(){$('md').style.display='none';$('ap').value=''}
+$('tu').onclick=function(){setMode('up')};$('tl').onclick=function(){setMode('in')};$('ac').onclick=closeM;
+$('ab').onclick=function(){if(me){me=null;S('rs_me',null);$('dm').textContent='';ui()}else openM('in')};
+$('as').onclick=function(){
+ var em=$('ae').value.trim().toLowerCase(),pw=$('ap').value,nm=$('an').value.trim(),er=$('ar');
+ if(em.indexOf('@')<1||em.indexOf('.')<0){er.textContent='Enter a valid email.';return}
+ if(pw.length<6){er.textContent='Password must be at least 6 characters.';return}
+ if(mode==='up'){
+  if(!nm){er.textContent='Please enter your name.';return}
+  if(users[em]){er.textContent='This email already has an account. Log in instead.';return}
+  var sl=Math.random().toString(36).slice(2);
+  sha(pw,sl).then(function(h){users[em]={name:nm,salt:sl,h:h};S('rs_users',users);me=em;S('rs_me',me);closeM();ui();$('dm').textContent='Welcome, '+nm+'! Choose an amount and donate.'});
+ }else{
+  var u=users[em];if(!u){er.textContent='No account found. Sign up first.';return}
+  sha(pw,u.salt).then(function(h){if(h!==u.h){er.textContent='Wrong password.';return}me=em;S('rs_me',me);closeM();ui();$('dm').textContent='Welcome back, '+u.name+'!'});
+ }
+};
+$('don').onclick=function(){
+ if(!me){openM('up');return}
+ dons.push({e:me,a:Number(amt),d:new Date().toLocaleDateString()});S('rs_don',dons);ui();
+ $('dm').textContent='Thank you, '+users[me].name.split(' ')[0]+'! Your $'+amt+' pledge is recorded. ✊';
+ if(PAY_LINK.indexOf('https://')===0){window.open(PAY_LINK,'_blank');$('dm').textContent+=' Finish your payment in the secure window.'}else{$('dm').textContent+=' Secure payments are not connected yet.'}
+};
+ui();
+document.getElementById('fb').onclick=function(){
+ var m=document.getElementById('fm').value.trim(),o=document.getElementById('fo');
+ if(!m){o.textContent='Please write a message first.';return}
+ var f=load('rs_feedback');f.push({n:document.getElementById('fn').value,r:document.getElementById('fr').value,m:m});save('rs_feedback',f);
+ document.getElementById('fm').value='';o.textContent='Thanks for your feedback!';
+};
+</script>
+</body>
+</html>
